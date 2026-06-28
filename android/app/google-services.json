@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "423283651261",
+    "project_id": "transaction-tracker-pooja",
+    "storage_bucket": "transaction-tracker-pooja.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423283651261:android:002a88d725083e2e8b3dd4",
+        "android_client_info": {
+          "package_name": "com.pooja.transaction_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "423283651261-sm7qo38k14h087eenq6ipm135t2p61th.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pooja.transaction_tracker",
+            "certificate_hash": "92fd59fa2c34ad852c84cba42e977d5cfab23f99"
+          }
+        },
+        {
+          "client_id": "423283651261-3hm5vbegh1qvt24plduado7k0n7gqm38.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKD3086GCYdQ_djYc6CPj7PGeF5V7mdK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "423283651261-3hm5vbegh1qvt24plduado7k0n7gqm38.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
